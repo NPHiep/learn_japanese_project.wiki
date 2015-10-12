@@ -1,1 +1,1 @@
-![](http://www.zennoh-wagyu.com/images/image_footer_flower.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/5/57/Mt._Fuji_banner.jpg)
