@@ -1,3 +1,5 @@
+![](https://www.expatads.com/adpics1/2014/5/Lets-Learn-Japanese53870e8d4055133cdd76.jpg)
+
 #対象
 日本語を勉強している人
 
